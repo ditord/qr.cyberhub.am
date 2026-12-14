@@ -5,9 +5,12 @@
   <meta charset="UTF-8">
   <title>QR Code Generator | CyberHUB</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Turn a link into a QR code and download it as an image.">
+  <meta name="description" content="Turn a website link into a QR code and download it as an image.">
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="alternate" hreflang="hy" href="index.html">
+  <link rel="alternate" hreflang="en" href="index-en.html">
+  <link rel="alternate" hreflang="x-default" href="index.html">
+  <link rel="stylesheet" href="style.css?v=5">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2YZ7RWL4Y8"></script>
   <script>
@@ -20,7 +23,13 @@
 
 <body>
   <main class="container">
-    <nav class="topbar end">
+    <nav class="topbar">
+      <div class="tabs">
+        <a href="index-en.html" class="tab active" aria-current="page">URL</a>
+        <a href="vcard-en.html" class="tab">vCard</a>
+        <a href="wifi-en.html" class="tab">Wi-Fi</a>
+        <a href="text-en.html" class="tab">Text</a>
+      </div>
       <div class="lang">
         <a href="index-en.html" class="active" aria-current="true">EN</a>
         <a href="index.html" lang="hy">ՀՅ</a>
@@ -28,15 +37,15 @@
     </nav>
 
     <header class="brand">
-      <img src="img/cyberhubamlogo.jpg" alt="CyberHUB">
+      <img src="img/cyberhubamlogo.jpg" alt="CyberHUB" width="88" height="88">
       <h1>QR Code Generator</h1>
-      <p class="lead">Turn a link into a QR code and download it as an image</p>
+      <p class="lead">Turn a website link into a QR code and download it as an image</p>
     </header>
 
-    <form id="qr-form" class="qr-form">
+    <form id="qr-form" class="qr-form" data-qr-type="url" novalidate>
       <div class="field">
-        <label for="qr-text">Link or text</label>
-        <input id="qr-text" class="text-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://cyberhub.am">
+        <label for="qr-url">Website URL</label>
+        <input id="qr-url" class="text-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://cyberhub.am">
       </div>
 
       <fieldset class="chips">
@@ -58,10 +67,10 @@
     </form>
 
     <p class="note">For help from the CyberHUB support desk, write to <a href="mailto:support@cyberhub.am">support@cyberhub.am</a>
-      or call <a href="tel:+37495938363">+374 95 93 83 63</a>.</p>
+      or call <a href="tel:+37455228811">+374 55 228811</a>.</p>
   </main>
-  <script src="vendor/qrcodejs/qrcode.min.js"></script>
-  <script src="js/script.js?v=3"></script>
+  <script src="vendor/qrcodejs/qrcode.min.js?v=5"></script>
+  <script src="js/script.js?v=5"></script>
 </body>
 
 </html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hy" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Տեքստի QR կոդերի գեներատոր | CyberHUB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Վերածեք ցանկացած տեքստ կամ նշում QR կոդի և ներբեռնեք որպես պատկեր։">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="alternate" hreflang="hy" href="text.html">
+  <link rel="alternate" hreflang="en" href="text-en.html">
+  <link rel="alternate" hreflang="x-default" href="text.html">
+  <link rel="stylesheet" href="style.css?v=5">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2YZ7RWL4Y8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-2YZ7RWL4Y8');
+  </script>
+</head>
+
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <div class="tabs">
+        <a href="index.html" class="tab">Հղում</a>
+        <a href="vcard.html" class="tab">Այցեքարտ</a>
+        <a href="wifi.html" class="tab">Wi-Fi</a>
+        <a href="text.html" class="tab active" aria-current="page">Տեքստ</a>
+      </div>
+      <div class="lang">
+        <a href="text-en.html" lang="en">EN</a>
+        <a href="text.html" class="active" aria-current="true">ՀՅ</a>
+      </div>
+    </nav>
+
+    <header class="brand">
+      <img src="img/cyberhubamlogo.jpg" alt="CyberHUB" width="88" height="88">
+      <h1>Տեքստի QR կոդ</h1>
+      <p class="lead">Վերածեք ցանկացած տեքստ կամ հաղորդագրություն QR կոդի</p>
+    </header>
+
+    <form id="qr-form" class="qr-form" data-qr-type="text" novalidate>
+      <div class="field">
+        <label for="qr-text">Տեքստ</label>
+        <textarea id="qr-text" class="text-input" rows="4" placeholder="Մուտքագրեք տեքստը այստեղ…"></textarea>
+      </div>
+
+      <fieldset class="chips">
+        <legend>Պատկերի չափը</legend>
+        <div class="chip-row">
+          <label class="chip"><input type="radio" name="size" value="200"> 200 px</label>
+          <label class="chip"><input type="radio" name="size" value="300" checked> 300 px</label>
+          <label class="chip"><input type="radio" name="size" value="500"> 500 px</label>
+          <label class="chip"><input type="radio" name="size" value="1000"> 1000 px</label>
+        </div>
+      </fieldset>
+
+      <div id="qr-preview" class="qr-preview" aria-live="polite"></div>
+      <p id="qr-error" class="form-error" role="alert"></p>
+
+      <div class="qr-actions">
+        <a id="qr-download" class="btn btn-primary" aria-disabled="true">Ներբեռնել PNG</a>
+      </div>
+    </form>
+
+    <p class="note">Աջակցության հարթակին դիմելու համար գրեք <a href="mailto:support@cyberhub.am">support@cyberhub.am</a> հասցեով
+      կամ զանգահարեք <a href="tel:+37455228811">+374 55 228811</a>։</p>
+  </main>
+  <script src="vendor/qrcodejs/qrcode.min.js?v=5"></script>
+  <script src="js/script.js?v=5"></script>
+</body>
+
+</html>

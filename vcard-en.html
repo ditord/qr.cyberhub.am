@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>vCard QR Code Generator | CyberHUB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a vCard contact QR code so people can save your details to their phone in one scan.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="alternate" hreflang="hy" href="vcard.html">
+  <link rel="alternate" hreflang="en" href="vcard-en.html">
+  <link rel="alternate" hreflang="x-default" href="vcard.html">
+  <link rel="stylesheet" href="style.css?v=5">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2YZ7RWL4Y8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-2YZ7RWL4Y8');
+  </script>
+</head>
+
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <div class="tabs">
+        <a href="index-en.html" class="tab">URL</a>
+        <a href="vcard-en.html" class="tab active" aria-current="page">vCard</a>
+        <a href="wifi-en.html" class="tab">Wi-Fi</a>
+        <a href="text-en.html" class="tab">Text</a>
+      </div>
+      <div class="lang">
+        <a href="vcard-en.html" class="active" aria-current="true">EN</a>
+        <a href="vcard.html" lang="hy">ՀՅ</a>
+      </div>
+    </nav>
+
+    <header class="brand">
+      <img src="img/cyberhubamlogo.jpg" alt="CyberHUB" width="88" height="88">
+      <h1>vCard QR Code</h1>
+      <p class="lead">Create a digital contact card people can save to their phone in one scan</p>
+    </header>
+
+    <form id="qr-form" class="qr-form" data-qr-type="vcard" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label for="vcard-first">First name</label>
+          <input id="vcard-first" class="text-input" type="text" autocomplete="off" placeholder="Jane">
+        </div>
+        <div class="field">
+          <label for="vcard-last">Last name</label>
+          <input id="vcard-last" class="text-input" type="text" autocomplete="off" placeholder="Doe">
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="vcard-org">Organization</label>
+          <input id="vcard-org" class="text-input" type="text" autocomplete="off" placeholder="CyberHUB">
+        </div>
+        <div class="field">
+          <label for="vcard-title">Job title</label>
+          <input id="vcard-title" class="text-input" type="text" autocomplete="off" placeholder="Security Specialist">
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="vcard-phone">Phone</label>
+          <input id="vcard-phone" class="text-input" type="tel" inputmode="tel" autocomplete="off" placeholder="+374 55 228811">
+        </div>
+        <div class="field">
+          <label for="vcard-email">Email</label>
+          <input id="vcard-email" class="text-input" type="email" inputmode="email" autocomplete="off" spellcheck="false" placeholder="support@cyberhub.am">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="vcard-url">Website</label>
+        <input id="vcard-url" class="text-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://cyberhub.am">
+      </div>
+
+      <fieldset class="chips">
+        <legend>Image size</legend>
+        <div class="chip-row">
+          <label class="chip"><input type="radio" name="size" value="200"> 200 px</label>
+          <label class="chip"><input type="radio" name="size" value="300" checked> 300 px</label>
+          <label class="chip"><input type="radio" name="size" value="500"> 500 px</label>
+          <label class="chip"><input type="radio" name="size" value="1000"> 1000 px</label>
+        </div>
+      </fieldset>
+
+      <div id="qr-preview" class="qr-preview" aria-live="polite"></div>
+      <p id="qr-error" class="form-error" role="alert"></p>
+
+      <div class="qr-actions">
+        <a id="qr-download" class="btn btn-primary" aria-disabled="true">Download PNG</a>
+      </div>
+    </form>
+
+    <p class="note">For help from the CyberHUB support desk, write to <a href="mailto:support@cyberhub.am">support@cyberhub.am</a>
+      or call <a href="tel:+37455228811">+374 55 228811</a>.</p>
+  </main>
+  <script src="vendor/qrcodejs/qrcode.min.js?v=5"></script>
+  <script src="js/script.js?v=5"></script>
+</body>
+
+</html>

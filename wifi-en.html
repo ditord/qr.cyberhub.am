@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Wi-Fi QR Code Generator | CyberHUB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a Wi-Fi QR code so guests can connect without typing the password.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="alternate" hreflang="hy" href="wifi.html">
+  <link rel="alternate" hreflang="en" href="wifi-en.html">
+  <link rel="alternate" hreflang="x-default" href="wifi.html">
+  <link rel="stylesheet" href="style.css?v=5">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2YZ7RWL4Y8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-2YZ7RWL4Y8');
+  </script>
+</head>
+
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <div class="tabs">
+        <a href="index-en.html" class="tab">URL</a>
+        <a href="vcard-en.html" class="tab">vCard</a>
+        <a href="wifi-en.html" class="tab active" aria-current="page">Wi-Fi</a>
+        <a href="text-en.html" class="tab">Text</a>
+      </div>
+      <div class="lang">
+        <a href="wifi-en.html" class="active" aria-current="true">EN</a>
+        <a href="wifi.html" lang="hy">ՀՅ</a>
+      </div>
+    </nav>
+
+    <header class="brand">
+      <img src="img/cyberhubamlogo.jpg" alt="CyberHUB" width="88" height="88">
+      <h1>Wi-Fi QR Code</h1>
+      <p class="lead">Let guests join your Wi-Fi network with a single camera scan</p>
+    </header>
+
+    <form id="qr-form" class="qr-form" data-qr-type="wifi" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label for="wifi-ssid">Network name (SSID)</label>
+          <input id="wifi-ssid" class="text-input" type="text" autocomplete="off" spellcheck="false" placeholder="CyberHUB_Guest">
+        </div>
+        <div class="field" id="wifi-password-field">
+          <label for="wifi-password">Password</label>
+          <div class="input-box">
+            <input id="wifi-password" type="password" autocomplete="off" spellcheck="false" placeholder="••••••••">
+            <button type="button" class="icon-btn show_hide" aria-pressed="false" aria-label="Show password">
+              <svg class="eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+              <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19M1 1l22 22"/><path d="M14.12 14.12a3 3 0 1 1-4.24-4.24"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <fieldset class="chips">
+        <legend>Encryption</legend>
+        <div class="chip-row">
+          <label class="chip"><input type="radio" name="encryption" value="WPA" checked> WPA / WPA2 / WPA3</label>
+          <label class="chip"><input type="radio" name="encryption" value="WEP"> WEP</label>
+          <label class="chip"><input type="radio" name="encryption" value="nopass"> None</label>
+        </div>
+      </fieldset>
+
+      <label class="checkbox">
+        <input type="checkbox" id="wifi-hidden"> Hidden network
+      </label>
+
+      <fieldset class="chips">
+        <legend>Image size</legend>
+        <div class="chip-row">
+          <label class="chip"><input type="radio" name="size" value="200"> 200 px</label>
+          <label class="chip"><input type="radio" name="size" value="300" checked> 300 px</label>
+          <label class="chip"><input type="radio" name="size" value="500"> 500 px</label>
+          <label class="chip"><input type="radio" name="size" value="1000"> 1000 px</label>
+        </div>
+      </fieldset>
+
+      <div id="qr-preview" class="qr-preview" aria-live="polite"></div>
+      <p id="qr-error" class="form-error" role="alert"></p>
+
+      <div class="qr-actions">
+        <a id="qr-download" class="btn btn-primary" aria-disabled="true">Download PNG</a>
+      </div>
+    </form>
+
+    <p class="note">For help from the CyberHUB support desk, write to <a href="mailto:support@cyberhub.am">support@cyberhub.am</a>
+      or call <a href="tel:+37455228811">+374 55 228811</a>.</p>
+  </main>
+  <script src="vendor/qrcodejs/qrcode.min.js?v=5"></script>
+  <script src="js/script.js?v=5"></script>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Text QR Code Generator | CyberHUB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Turn plain text or notes into a scannable QR code image.">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="alternate" hreflang="hy" href="text.html">
+  <link rel="alternate" hreflang="en" href="text-en.html">
+  <link rel="alternate" hreflang="x-default" href="text.html">
+  <link rel="stylesheet" href="style.css?v=5">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2YZ7RWL4Y8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-2YZ7RWL4Y8');
+  </script>
+</head>
+
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <div class="tabs">
+        <a href="index-en.html" class="tab">URL</a>
+        <a href="vcard-en.html" class="tab">vCard</a>
+        <a href="wifi-en.html" class="tab">Wi-Fi</a>
+        <a href="text-en.html" class="tab active" aria-current="page">Text</a>
+      </div>
+      <div class="lang">
+        <a href="text-en.html" class="active" aria-current="true">EN</a>
+        <a href="text.html" lang="hy">ՀՅ</a>
+      </div>
+    </nav>
+
+    <header class="brand">
+      <img src="img/cyberhubamlogo.jpg" alt="CyberHUB" width="88" height="88">
+      <h1>Text QR Code</h1>
+      <p class="lead">Turn plain text or a short note into a scannable QR code</p>
+    </header>
+
+    <form id="qr-form" class="qr-form" data-qr-type="text" novalidate>
+      <div class="field">
+        <label for="qr-text">Text</label>
+        <textarea id="qr-text" class="text-input" rows="4" placeholder="Enter your text here…"></textarea>
+      </div>
+
+      <fieldset class="chips">
+        <legend>Image size</legend>
+        <div class="chip-row">
+          <label class="chip"><input type="radio" name="size" value="200"> 200 px</label>
+          <label class="chip"><input type="radio" name="size" value="300" checked> 300 px</label>
+          <label class="chip"><input type="radio" name="size" value="500"> 500 px</label>
+          <label class="chip"><input type="radio" name="size" value="1000"> 1000 px</label>
+        </div>
+      </fieldset>
+
+      <div id="qr-preview" class="qr-preview" aria-live="polite"></div>
+      <p id="qr-error" class="form-error" role="alert"></p>
+
+      <div class="qr-actions">
+        <a id="qr-download" class="btn btn-primary" aria-disabled="true">Download PNG</a>
+      </div>
+    </form>
+
+    <p class="note">For help from the CyberHUB support desk, write to <a href="mailto:support@cyberhub.am">support@cyberhub.am</a>
+      or call <a href="tel:+37455228811">+374 55 228811</a>.</p>
+  </main>
+  <script src="vendor/qrcodejs/qrcode.min.js?v=5"></script>
+  <script src="js/script.js?v=5"></script>
+</body>
+
+</html>

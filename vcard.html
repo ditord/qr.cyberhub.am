@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="hy" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Այցեքարտի (vCard) QR կոդ | CyberHUB</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ստեղծեք թվային այցեքարտի (vCard) QR կոդ՝ կոնտակտային տվյալները հեռախոսում արագ պահպանելու համար։">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="alternate" hreflang="hy" href="vcard.html">
+  <link rel="alternate" hreflang="en" href="vcard-en.html">
+  <link rel="alternate" hreflang="x-default" href="vcard.html">
+  <link rel="stylesheet" href="style.css?v=5">
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2YZ7RWL4Y8"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-2YZ7RWL4Y8');
+  </script>
+</head>
+
+<body>
+  <main class="container">
+    <nav class="topbar">
+      <div class="tabs">
+        <a href="index.html" class="tab">Հղում</a>
+        <a href="vcard.html" class="tab active" aria-current="page">Այցեքարտ</a>
+        <a href="wifi.html" class="tab">Wi-Fi</a>
+        <a href="text.html" class="tab">Տեքստ</a>
+      </div>
+      <div class="lang">
+        <a href="vcard-en.html" lang="en">EN</a>
+        <a href="vcard.html" class="active" aria-current="true">ՀՅ</a>
+      </div>
+    </nav>
+
+    <header class="brand">
+      <img src="img/cyberhubamlogo.jpg" alt="CyberHUB" width="88" height="88">
+      <h1>Այցեքարտի QR կոդ</h1>
+      <p class="lead">Ստեղծեք կոնտակտային քարտի (vCard) QR կոդ՝ տվյալները հեռախոսում արագ պահպանելու համար</p>
+    </header>
+
+    <form id="qr-form" class="qr-form" data-qr-type="vcard" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label for="vcard-first">Անուն</label>
+          <input id="vcard-first" class="text-input" type="text" autocomplete="off" placeholder="Արամ">
+        </div>
+        <div class="field">
+          <label for="vcard-last">Ազգանուն</label>
+          <input id="vcard-last" class="text-input" type="text" autocomplete="off" placeholder="Հակոբյան">
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="vcard-org">Կազմակերպություն</label>
+          <input id="vcard-org" class="text-input" type="text" autocomplete="off" placeholder="CyberHUB">
+        </div>
+        <div class="field">
+          <label for="vcard-title">Պաշտոն</label>
+          <input id="vcard-title" class="text-input" type="text" autocomplete="off" placeholder="Մասնագետ">
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="vcard-phone">Հեռախոս</label>
+          <input id="vcard-phone" class="text-input" type="tel" inputmode="tel" autocomplete="off" placeholder="+374 55 228811">
+        </div>
+        <div class="field">
+          <label for="vcard-email">Էլ․ փոստ</label>
+          <input id="vcard-email" class="text-input" type="email" inputmode="email" autocomplete="off" spellcheck="false" placeholder="support@cyberhub.am">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="vcard-url">Կայք</label>
+        <input id="vcard-url" class="text-input" type="text" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://cyberhub.am">
+      </div>
+
+      <fieldset class="chips">
+        <legend>Պատկերի չափը</legend>
+        <div class="chip-row">
+          <label class="chip"><input type="radio" name="size" value="200"> 200 px</label>
+          <label class="chip"><input type="radio" name="size" value="300" checked> 300 px</label>
+          <label class="chip"><input type="radio" name="size" value="500"> 500 px</label>
+          <label class="chip"><input type="radio" name="size" value="1000"> 1000 px</label>
+        </div>
+      </fieldset>
+
+      <div id="qr-preview" class="qr-preview" aria-live="polite"></div>
+      <p id="qr-error" class="form-error" role="alert"></p>
+
+      <div class="qr-actions">
+        <a id="qr-download" class="btn btn-primary" aria-disabled="true">Ներբեռնել PNG</a>
+      </div>
+    </form>
+
+    <p class="note">Աջակցության հարթակին դիմելու համար գրեք <a href="mailto:support@cyberhub.am">support@cyberhub.am</a> հասցեով
+      կամ զանգահարեք <a href="tel:+37455228811">+374 55 228811</a>։</p>
+  </main>
+  <script src="vendor/qrcodejs/qrcode.min.js?v=5"></script>
+  <script src="js/script.js?v=5"></script>
+</body>
+
+</html>
